@@ -1,0 +1,83 @@
+{
+  "seed": 42,
+  "n": 32,
+  "steps": 100,
+  "duration": 20.0,
+  "methods": [
+    {
+      "method": "fixed-coarse",
+      "rmse_q": 0.06937373526935281,
+      "rmse_p": 0.07490416942116568,
+      "max_energy_drift": 0.012793950112999886,
+      "mean_max_energy_drift": 0.006857324566140147,
+      "crossing_count_matches": 32,
+      "n_trajectories": 32,
+      "force_evaluations": 6400,
+      "refinement_nodes": 0,
+      "rejected_phase": 0,
+      "rejected_energy": 0,
+      "rejected_events": 0,
+      "seconds": 0.0026094720001310634
+    },
+    {
+      "method": "fixed-fine",
+      "rmse_q": 0.0010864526119178067,
+      "rmse_p": 0.0011593983372926294,
+      "max_energy_drift": 0.0001947500436534355,
+      "mean_max_energy_drift": 0.0001020266344345204,
+      "crossing_count_matches": 32,
+      "n_trajectories": 32,
+      "force_evaluations": 51200,
+      "refinement_nodes": 0,
+      "rejected_phase": 0,
+      "rejected_energy": 0,
+      "rejected_events": 0,
+      "seconds": 0.02035215499995502
+    },
+    {
+      "method": "adaptive",
+      "rmse_q": 0.00029814659914527615,
+      "rmse_p": 0.0003544627224392903,
+      "max_energy_drift": 6.250614491365436e-05,
+      "mean_max_energy_drift": 4.3018964335853494e-05,
+      "crossing_count_matches": 32,
+      "n_trajectories": 32,
+      "force_evaluations": 98184,
+      "refinement_nodes": 10673,
+      "rejected_phase": 6465,
+      "rejected_energy": 10159,
+      "rejected_events": 1,
+      "seconds": 0.26095908399997825
+    },
+    {
+      "method": "phase-only",
+      "rmse_q": 0.0011029811777751428,
+      "rmse_p": 0.0012198788755827523,
+      "max_energy_drift": 0.000237506171607893,
+      "mean_max_energy_drift": 0.0001384445817740128,
+      "crossing_count_matches": 32,
+      "n_trajectories": 32,
+      "force_evaluations": 64504,
+      "refinement_nodes": 6463,
+      "rejected_phase": 6463,
+      "rejected_energy": 0,
+      "rejected_events": 0,
+      "seconds": 0.15251760000001013
+    },
+    {
+      "method": "reference",
+      "rmse_q": 0.0,
+      "rmse_p": 0.0,
+      "max_energy_drift": 2.7755575615628914e-15,
+      "mean_max_energy_drift": 1.283261691353843e-15,
+      "crossing_count_matches": 32,
+      "n_trajectories": 32,
+      "force_evaluations": 317509,
+      "refinement_nodes": 0,
+      "rejected_phase": 0,
+      "rejected_energy": 0,
+      "rejected_events": 0,
+      "seconds": 2.553977469000074
+    }
+  ]
+}

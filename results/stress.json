@@ -1,0 +1,86 @@
+[
+  {
+    "method": "fixed-coarse",
+    "energies": [
+      -0.0001,
+      -1e-05,
+      -1e-06,
+      1e-06,
+      1e-05,
+      0.0001
+    ],
+    "crossings": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "max_energy_drift": 0.05127751782690758,
+    "force_evaluations": 600
+  },
+  {
+    "method": "fixed-fine",
+    "energies": [
+      -0.0001,
+      -1e-05,
+      -1e-06,
+      1e-06,
+      1e-05,
+      0.0001
+    ],
+    "crossings": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "max_energy_drift": 0.00016294076705468684,
+    "force_evaluations": 9600
+  },
+  {
+    "method": "adaptive",
+    "energies": [
+      -0.0001,
+      -1e-05,
+      -1e-06,
+      1e-06,
+      1e-05,
+      0.0001
+    ],
+    "crossings": [
+      0,
+      0,
+      0,
+      2,
+      2,
+      2
+    ],
+    "max_energy_drift": 2.452299385790067e-07,
+    "force_evaluations": 166880
+  },
+  {
+    "method": "reference",
+    "energies": [
+      -0.0001,
+      -1e-05,
+      -1e-06,
+      1e-06,
+      1e-05,
+      0.0001
+    ],
+    "crossings": [
+      0,
+      0,
+      0,
+      2,
+      2,
+      2
+    ],
+    "max_energy_drift": 1.3035119197820884e-15,
+    "force_evaluations": 73017
+  }
+]
